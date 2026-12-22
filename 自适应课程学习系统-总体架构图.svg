@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1080" viewBox="0 0 1800 1080" role="img" aria-label="自适应课程学习系统架构图">
+<rect width="1800" height="1080" fill="#F6F8FA" />
+<text x="60" y="78" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="48" font-weight="700" fill="#19354A">自适应课程学习系统架构</text>
+<text x="62" y="127" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="400" fill="#486476">RAG 混合检索与 Multi-Agent 协同   /   Web 应用、在线问答与后台资料处理</text>
+<rect x="60" y="185" width="450" height="145" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="62" y="201" width="6" height="113" rx="3" fill="#28688A" stroke="none" stroke-width="2" />
+<text x="85" y="230" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">Vue 3 学生工作台</text>
+<text x="85" y="269" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">课程资料 · 学习对话 · 自测 · 计划</text>
+<text x="85" y="304" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">REST 提交请求，SSE 接收进度</text>
+<rect x="675" y="185" width="450" height="145" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="677" y="201" width="6" height="113" rx="3" fill="#28688A" stroke="none" stroke-width="2" />
+<text x="700" y="230" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">Spring Boot 业务服务</text>
+<text x="700" y="269" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">鉴权 · 课程范围 · 版本发布</text>
+<text x="700" y="304" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">事务判分 · 掌握度 · 复习任务</text>
+<rect x="1290" y="185" width="450" height="145" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="1292" y="201" width="6" height="113" rx="3" fill="#28688A" stroke="none" stroke-width="2" />
+<text x="1315" y="230" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">MySQL 业务库</text>
+<text x="1315" y="269" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">用户与课程 · 资料版本 · 运行记录</text>
+<text x="1315" y="304" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">作答 · 掌握记录 · 任务 · Outbox</text>
+<polyline points="510,252 675,252" fill="none" stroke="#28688A" stroke-width="4" />
+<polygon points="675.0,252.0 661.6,258.7 661.6,245.3" fill="#28688A" />
+<text x="540" y="234" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#28688A">HTTPS</text>
+<polyline points="1125,252 1290,252" fill="none" stroke="#28688A" stroke-width="4" />
+<polygon points="1290.0,252.0 1276.6,258.7 1276.6,245.3" fill="#28688A" />
+<text x="1158" y="234" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" fill="#28688A">MyBatis</text>
+<rect x="60" y="428" width="795" height="541" rx="15" fill="#EAF4F2" stroke="none" stroke-width="2" />
+<rect x="945" y="428" width="795" height="541" rx="15" fill="#F8F2E7" stroke="none" stroke-width="2" />
+<text x="87" y="477" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#10716C">在线学习</text>
+<text x="971" y="477" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#926326">异步处理</text>
+<rect x="89" y="510" width="738" height="164" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="91" y="526" width="6" height="132" rx="3" fill="#10716C" stroke="none" stroke-width="2" />
+<text x="114" y="555" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">FastAPI + LangGraph</text>
+<text x="114" y="594" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">主控分派研读、教学、核验、复习规划角色</text>
+<text x="114" y="629" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">DeepSeek 生成与核验；BGE 将问题向量化</text>
+<rect x="89" y="782" width="738" height="151" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="91" y="798" width="6" height="119" rx="3" fill="#10716C" stroke="none" stroke-width="2" />
+<text x="114" y="827" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">Elasticsearch 课程片段索引</text>
+<text x="114" y="866" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">BM25 关键词召回 + kNN 向量召回</text>
+<text x="114" y="901" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">应用层 RRF 融合，返回片段、资料版本及原文位置</text>
+<rect x="972" y="510" width="740" height="106" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="974" y="526" width="6" height="74" rx="3" fill="#926326" stroke="none" stroke-width="2" />
+<text x="997" y="555" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">Kafka 事件总线</text>
+<text x="997" y="594" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">文档版本待处理、测验已判分等事件</text>
+<rect x="972" y="681" width="740" height="145" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="974" y="697" width="6" height="113" rx="3" fill="#926326" stroke="none" stroke-width="2" />
+<text x="997" y="726" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">Python Worker</text>
+<text x="997" y="765" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">解析 PPTX / PDF / 笔记，按需运行 PaddleOCR</text>
+<text x="997" y="800" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">BGE 向量化并写索引；就绪后回调 Java 激活版本</text>
+<rect x="972" y="871" width="740" height="77" rx="15" fill="#FFFFFF" stroke="#CCDADF" stroke-width="2" />
+<rect x="974" y="887" width="6" height="45" rx="3" fill="#926326" stroke="none" stroke-width="2" />
+<text x="997" y="916" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" font-weight="700" fill="#19354A">私有文件卷</text>
+<text x="997" y="955" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465" />
+<text x="1190" y="916" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#375465">原件、页图、解析清单</text>
+<polyline points="790,330 790,376 457,376 457,508" fill="none" stroke="#10716C" stroke-width="4" />
+<polygon points="457.0,508.0 450.3,494.6 463.7,494.6" fill="#10716C" />
+<text x="480" y="367" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#10716C">携带授权范围调用</text>
+<polyline points="1520,330 1520,385 1350,385 1350,508" fill="none" stroke="#926326" stroke-width="4" />
+<polygon points="1350.0,508.0 1343.3,494.6 1356.7,494.6" fill="#926326" />
+<text x="1315" y="368" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#926326">发布器读取 Outbox</text>
+<polyline points="457,674 457,780" fill="none" stroke="#10716C" stroke-width="4" />
+<polygon points="457.0,780.0 450.3,766.6 463.7,766.6" fill="#10716C" />
+<text x="478" y="736" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#10716C">按用户、课程、版本检索</text>
+<polyline points="1350,616 1350,679" fill="none" stroke="#926326" stroke-width="4" />
+<polygon points="1350.0,679.0 1343.3,665.6 1356.7,665.6" fill="#926326" />
+<text x="1370" y="655" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#926326">消费文档任务</text>
+<polyline points="972,757 898,757 898,852 828,852" fill="none" stroke="#926326" stroke-width="4" />
+<polygon points="828.0,852.0 841.4,845.3 841.4,858.7" fill="#926326" />
+<text x="840" y="738" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#926326">建索引</text>
+<polyline points="1350,826 1350,869" fill="none" stroke="#926326" stroke-width="4" />
+<polygon points="1350.0,869.0 1343.3,855.6 1356.7,855.6" fill="#926326" />
+<text x="63" y="1035" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#486476">模型工具经业务服务写入学习记录；交卷触发复习建议刷新，学生接受后保存为任务。</text>
+</svg>
