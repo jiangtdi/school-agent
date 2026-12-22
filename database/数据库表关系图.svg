@@ -1,0 +1,502 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2648" height="1796" viewBox="0 0 2648 1796" role="img" aria-labelledby="title desc">
+<title id="title">自适应课程学习系统 · 数据库实体关系图</title><desc id="desc">MySQL 物理表结构。乌鸦脚表示法展示 10 张表、81 个字段和 12 条外键。课程可空代表全局对话。</desc>
+<rect x="0" y="0" width="2648" height="1796" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1.6"/>
+<rect x="56" y="45" width="9" height="57" rx="0" fill="#076d67" stroke="none" stroke-width="1.6"/>
+<text x="88" y="86" fill="#142d46" font-family="Microsoft YaHei" font-size="40" font-weight="bold" text-anchor="start">自适应课程学习系统 · 数据库实体关系图</text>
+<text x="2592" y="83" fill="#50667a" font-family="Microsoft YaHei" font-size="23" font-weight="normal" text-anchor="end">MySQL   /   InnoDB      ·      10 张表      ·      81 个字段      ·      12 条外键</text>
+<path d="M56 122 L2592 122" fill="none" stroke="#cad5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="app_user">
+<rect x="56" y="203" width="535" height="242" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="56" y="203" width="535" height="60" rx="10" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<rect x="56" y="243" width="535" height="20" rx="0" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<text x="74" y="242" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">app_user</text>
+<text x="573" y="241" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">学生账号</text>
+<rect x="67" y="274" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="291" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="172" y="293" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="562" y="292" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="57" y="303" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="67" y="308" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="325" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="327" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">username</text>
+<text x="562" y="326" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(32)</text>
+<text x="172" y="361" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">password_hash</text>
+<text x="562" y="360" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(255)</text>
+<rect x="57" y="371" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="395" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="562" y="394" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="172" y="429" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="562" y="428" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="course">
+<rect x="723" y="169" width="535" height="310" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="723" y="169" width="535" height="60" rx="10" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<rect x="723" y="209" width="535" height="20" rx="0" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<text x="741" y="208" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">course</text>
+<text x="1240" y="207" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">个人课程</text>
+<rect x="734" y="240" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="257" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<rect x="766" y="240" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="780.5" y="257" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="839" y="259" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="1229" y="258" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="724" y="269" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="734" y="274" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="291" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<rect x="766" y="274" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="780.5" y="291" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="839" y="293" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">owner_id</text>
+<text x="1229" y="292" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<text x="839" y="327" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">name</text>
+<text x="1229" y="326" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(100)</text>
+<rect x="724" y="337" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="361" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">target_date</text>
+<text x="1229" y="360" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATE</text>
+<circle cx="1244" cy="354" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<text x="839" y="395" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">deleted_at</text>
+<text x="1229" y="394" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<circle cx="1244" cy="388" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="724" y="405" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="429" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="1229" y="428" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="839" y="463" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="1229" y="462" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="document">
+<rect x="1390" y="169" width="535" height="344" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="1390" y="169" width="535" height="60" rx="10" fill="#076d67" stroke="none" stroke-width="1.6"/>
+<rect x="1390" y="209" width="535" height="20" rx="0" fill="#076d67" stroke="none" stroke-width="1.6"/>
+<text x="1408" y="208" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">document</text>
+<text x="1907" y="207" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">学习资料</text>
+<rect x="1401" y="240" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="1415.5" y="257" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<rect x="1433" y="240" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="1447.5" y="257" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="1506" y="259" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="1896" y="258" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="1391" y="269" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="1401" y="274" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="1415.5" y="291" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="1506" y="293" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">course_id</text>
+<text x="1896" y="292" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<text x="1506" y="327" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">title</text>
+<text x="1896" y="326" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(200)</text>
+<rect x="1391" y="337" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="361" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">source_kind</text>
+<text x="1896" y="360" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(16)</text>
+<rect x="1401" y="376" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="1415.5" y="393" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="1506" y="395" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">active_version_id</text>
+<text x="1896" y="394" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<circle cx="1911" cy="388" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="1391" y="405" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="429" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">deleted_at</text>
+<text x="1896" y="428" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<circle cx="1911" cy="422" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<text x="1506" y="463" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="1896" y="462" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<rect x="1391" y="473" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="497" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="1896" y="496" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="document_version">
+<rect x="2057" y="152" width="535" height="378" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="2057" y="152" width="535" height="60" rx="10" fill="#076d67" stroke="none" stroke-width="1.6"/>
+<rect x="2057" y="192" width="535" height="20" rx="0" fill="#076d67" stroke="none" stroke-width="1.6"/>
+<text x="2075" y="191" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">document_version</text>
+<text x="2574" y="190" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">资料版本</text>
+<rect x="2068" y="223" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="2082.5" y="240" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<rect x="2100" y="223" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="2114.5" y="240" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U2</text>
+<text x="2173" y="242" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="2563" y="241" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="2058" y="252" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="2068" y="257" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="2082.5" y="274" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<rect x="2100" y="257" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="2114.5" y="274" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<rect x="2132" y="257" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="2146.5" y="274" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U2</text>
+<text x="2173" y="276" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">document_id</text>
+<text x="2563" y="275" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="2068" y="291" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="2082.5" y="308" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="2173" y="310" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">version_no</text>
+<text x="2563" y="309" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">INT UNSIGNED</text>
+<rect x="2058" y="320" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="344" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">file_key</text>
+<text x="2563" y="343" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(512)</text>
+<text x="2173" y="378" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">manifest_key</text>
+<text x="2563" y="377" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(512)</text>
+<circle cx="2578" cy="371" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="2058" y="388" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="412" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">state</text>
+<text x="2563" y="411" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(24)</text>
+<text x="2173" y="446" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">error_message</text>
+<text x="2563" y="445" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(512)</text>
+<circle cx="2578" cy="439" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="2058" y="456" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="480" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="2563" y="479" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="2173" y="514" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="2563" y="513" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="chat_message">
+<rect x="56" y="645" width="535" height="514" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="56" y="645" width="535" height="60" rx="10" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<rect x="56" y="685" width="535" height="20" rx="0" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<text x="74" y="684" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">chat_message</text>
+<text x="573" y="683" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">对话消息</text>
+<rect x="67" y="716" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="733" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="172" y="735" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="562" y="734" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="57" y="745" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="67" y="750" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="767" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<rect x="99" y="750" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="113.5" y="767" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="769" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">user_id</text>
+<text x="562" y="768" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="67" y="784" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="801" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="172" y="803" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">course_id</text>
+<text x="562" y="802" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<circle cx="577" cy="796" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="57" y="813" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="837" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">request_context_json</text>
+<text x="562" y="836" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<circle cx="577" cy="830" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<text x="172" y="871" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">source_course_ids_json</text>
+<text x="562" y="870" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<circle cx="577" cy="864" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="57" y="881" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="67" y="886" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="903" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="905" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">thread_key</text>
+<text x="562" y="904" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">CHAR(36)</text>
+<rect x="67" y="920" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="937" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="939" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">turn_key</text>
+<text x="562" y="938" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">CHAR(36)</text>
+<rect x="57" y="949" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="67" y="954" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="971" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="973" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">role</text>
+<text x="562" y="972" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(16)</text>
+<text x="172" y="1007" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">content</text>
+<text x="562" y="1006" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">MEDIUMTEXT</text>
+<rect x="57" y="1017" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="1041" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">state</text>
+<text x="562" y="1040" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(24)</text>
+<text x="172" y="1075" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">citations_json</text>
+<text x="562" y="1074" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<circle cx="577" cy="1068" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="57" y="1085" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="1109" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="562" y="1108" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="172" y="1143" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="562" y="1142" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="knowledge_point">
+<rect x="723" y="781" width="535" height="242" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="723" y="781" width="535" height="60" rx="10" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<rect x="723" y="821" width="535" height="20" rx="0" fill="#285e99" stroke="none" stroke-width="1.6"/>
+<text x="741" y="820" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">knowledge_point</text>
+<text x="1240" y="819" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">课程知识点</text>
+<rect x="734" y="852" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="869" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="839" y="871" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="1229" y="870" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="724" y="881" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="734" y="886" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="903" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<rect x="766" y="886" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="780.5" y="903" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="839" y="905" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">course_id</text>
+<text x="1229" y="904" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="734" y="920" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="937" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="839" y="939" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">name</text>
+<text x="1229" y="938" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(120)</text>
+<rect x="724" y="949" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="973" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="1229" y="972" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="839" y="1007" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="1229" y="1006" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="review_task">
+<rect x="1390" y="697" width="535" height="412" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="1390" y="697" width="535" height="60" rx="10" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<rect x="1390" y="737" width="535" height="20" rx="0" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<text x="1408" y="736" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">review_task</text>
+<text x="1907" y="735" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">复习建议与任务</text>
+<rect x="1401" y="768" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="1415.5" y="785" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="1506" y="787" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="1896" y="786" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="1391" y="797" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="1401" y="802" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="1415.5" y="819" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="1506" y="821" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">point_id</text>
+<text x="1896" y="820" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<text x="1506" y="855" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">state</text>
+<text x="1896" y="854" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(24)</text>
+<rect x="1391" y="865" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="889" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">due_date</text>
+<text x="1896" y="888" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATE</text>
+<text x="1506" y="923" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">minutes</text>
+<text x="1896" y="922" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">SMALLINT UNSIGNED</text>
+<rect x="1391" y="933" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="957" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">reason</text>
+<text x="1896" y="956" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(512)</text>
+<text x="1506" y="991" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">basis_item_ids_json</text>
+<text x="1896" y="990" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<rect x="1391" y="1001" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="1025" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">row_version</text>
+<text x="1896" y="1024" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">INT UNSIGNED</text>
+<text x="1506" y="1059" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="1896" y="1058" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<rect x="1391" y="1069" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="1506" y="1093" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="1896" y="1092" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="outbox_event">
+<rect x="2057" y="721" width="535" height="276" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="2057" y="721" width="535" height="60" rx="10" fill="#4a5f74" stroke="none" stroke-width="1.6"/>
+<rect x="2057" y="761" width="535" height="20" rx="0" fill="#4a5f74" stroke="none" stroke-width="1.6"/>
+<text x="2075" y="760" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">outbox_event</text>
+<text x="2574" y="759" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">事件投递</text>
+<rect x="2068" y="792" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="2082.5" y="809" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="2173" y="811" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="2563" y="810" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="2058" y="821" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="845" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">event_type</text>
+<text x="2563" y="844" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(64)</text>
+<text x="2173" y="879" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">payload_json</text>
+<text x="2563" y="878" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<rect x="2058" y="889" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="913" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">published_at</text>
+<text x="2563" y="912" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<circle cx="2578" cy="906" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<text x="2173" y="947" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="2563" y="946" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<rect x="2058" y="957" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="2173" y="981" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="2563" y="980" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="quiz">
+<rect x="56" y="1340" width="535" height="310" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="56" y="1340" width="535" height="60" rx="10" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<rect x="56" y="1380" width="535" height="20" rx="0" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<text x="74" y="1379" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">quiz</text>
+<text x="573" y="1378" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">个人测验</text>
+<rect x="67" y="1411" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="1428" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="172" y="1430" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="562" y="1429" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="57" y="1440" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="67" y="1445" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="1462" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="172" y="1464" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">course_id</text>
+<text x="562" y="1463" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="67" y="1479" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="81.5" y="1496" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<rect x="99" y="1479" width="29" height="24" rx="4" fill="#d7f1eb" stroke="none" stroke-width="1.6"/>
+<text x="113.5" y="1496" fill="#076d67" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">U1</text>
+<text x="172" y="1498" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">origin_message_id</text>
+<text x="562" y="1497" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="57" y="1508" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="1532" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">title</text>
+<text x="562" y="1531" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(200)</text>
+<text x="172" y="1566" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">submitted_at</text>
+<text x="562" y="1565" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<circle cx="577" cy="1559" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="57" y="1576" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="172" y="1600" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="562" y="1599" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="172" y="1634" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="562" y="1633" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="quiz_item">
+<rect x="723" y="1273" width="535" height="446" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<rect x="723" y="1273" width="535" height="60" rx="10" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<rect x="723" y="1313" width="535" height="20" rx="0" fill="#594a8b" stroke="none" stroke-width="1.6"/>
+<text x="741" y="1312" fill="#ffffff" font-family="Consolas" font-size="26" font-weight="bold" text-anchor="start">quiz_item</text>
+<text x="1240" y="1311" fill="#ffffff" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">测验题目与首答</text>
+<rect x="734" y="1344" width="29" height="24" rx="4" fill="#ffebbd" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="1361" fill="#83500a" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">PK</text>
+<text x="839" y="1363" fill="#142d46" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">id</text>
+<text x="1229" y="1362" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="724" y="1373" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<rect x="734" y="1378" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="1395" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="839" y="1397" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">quiz_id</text>
+<text x="1229" y="1396" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="734" y="1412" width="29" height="24" rx="4" fill="#dfecfb" stroke="none" stroke-width="1.6"/>
+<text x="748.5" y="1429" fill="#285e99" font-family="Consolas" font-size="16" font-weight="bold" text-anchor="middle">FK</text>
+<text x="839" y="1431" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">point_id</text>
+<text x="1229" y="1430" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">BIGINT</text>
+<rect x="724" y="1441" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="1465" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">stem</text>
+<text x="1229" y="1464" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">TEXT</text>
+<text x="839" y="1499" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">options_json</text>
+<text x="1229" y="1498" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<rect x="724" y="1509" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="1533" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">answer_key</text>
+<text x="1229" y="1532" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(16)</text>
+<text x="839" y="1567" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">explanation</text>
+<text x="1229" y="1566" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">TEXT</text>
+<rect x="724" y="1577" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="1601" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">evidence_json</text>
+<text x="1229" y="1600" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">JSON</text>
+<text x="839" y="1635" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">selected_key</text>
+<text x="1229" y="1634" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">VARCHAR(16)</text>
+<circle cx="1244" cy="1628" r="4" stroke="#076d67" stroke-width="2.5" fill="#ffffff"/>
+<rect x="724" y="1645" width="533" height="34" rx="0" fill="#f0f4f8" stroke="none" stroke-width="1.6"/>
+<text x="839" y="1669" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">created_at</text>
+<text x="1229" y="1668" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+<text x="839" y="1703" fill="#142d46" font-family="Consolas" font-size="20" font-weight="normal" text-anchor="start">updated_at</text>
+<text x="1229" y="1702" fill="#50667a" font-family="Consolas" font-size="18" font-weight="normal" text-anchor="end">DATETIME(3)</text>
+</g>
+<g id="rel-course-app_user">
+<path d="M591 324 L723 324" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 314 L601 334" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 314 L612 334" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M721 335 L703 324 L721 313" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="693" cy="324" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="657" y="306" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">拥有</text>
+</g>
+<g id="rel-document-course">
+<path d="M1258 324 L1390 324" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1268 314 L1268 334" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1279 314 L1279 334" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1388 335 L1370 324 L1388 313" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1360" cy="324" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1324" y="306" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">收录</text>
+</g>
+<g id="rel-document_version-document">
+<path d="M1925 264 L2057 264" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1935 254 L1935 274" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1946 254 L1946 274" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2055 275 L2037 264 L2055 253" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="2027" cy="264" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1991" y="246" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">包含版本</text>
+</g>
+<g id="rel-document-document_version">
+<path d="M2057 410 L1925 410" fill="none" stroke="#076d67" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2047 420 L2047 400" fill="none" stroke="#076d67" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="2027" cy="410" r="7" stroke="#076d67" stroke-width="2.5" fill="#f6f8fb"/>
+<path d="M1935 400 L1935 420" fill="none" stroke="#076d67" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1955" cy="410" r="7" stroke="#076d67" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1991" y="392" fill="#076d67" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">当前版本</text>
+</g>
+<g id="rel-chat_message-app_user">
+<path d="M176 445 L176 645" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 455 L166 455" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 466 L166 466" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165 643 L176 625 L187 643" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="176" cy="615" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="235" y="554" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">消息归属</text>
+</g>
+<g id="rel-chat_message-course">
+<path d="M805 479 L805 545 L440 545 L440 645" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M815 489 L795 489" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="805" cy="509" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<path d="M429 643 L440 625 L451 643" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="615" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="624" y="528" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">单课范围</text>
+</g>
+<g id="rel-quiz-course">
+<path d="M933 479 L933 612 L657 612 L657 1214 L440 1214 L440 1340" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M943 489 L923 489" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M943 500 L923 500" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M429 1338 L440 1320 L451 1338" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="440" cy="1310" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="549" y="1197" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">测验归属</text>
+</g>
+<g id="rel-knowledge_point-course">
+<path d="M1115 479 L1115 781" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1125 489 L1105 489" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1125 500 L1105 500" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1104 779 L1115 761 L1126 779" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1115" cy="751" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1154" y="635" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">定义</text>
+</g>
+<g id="rel-review_task-knowledge_point">
+<path d="M1258 891 L1390 891" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1268 881 L1268 901" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1279 881 L1279 901" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1388 902 L1370 891 L1388 880" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1360" cy="891" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1324" y="873" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">复习安排</text>
+</g>
+<g id="rel-quiz_item-knowledge_point">
+<path d="M977 1023 L977 1273" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M987 1033 L967 1033" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M987 1044 L967 1044" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M966 1271 L977 1253 L988 1271" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="977" cy="1243" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="1036" y="1149" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">考查要点</text>
+</g>
+<g id="rel-quiz-chat_message">
+<path d="M176 1159 L176 1340" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 1169 L166 1169" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 1180 L166 1180" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 1330 L186 1330" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="176" cy="1310" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="236" y="1258" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">触发出题</text>
+</g>
+<g id="rel-quiz_item-quiz">
+<path d="M591 1490 L723 1490" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601 1480 L601 1500" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M612 1480 L612 1500" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M721 1501 L703 1490 L721 1479" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="693" cy="1490" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="657" y="1472" fill="#49657b" font-family="Microsoft YaHei" font-size="19" font-weight="bold" text-anchor="middle">包含题目</text>
+</g>
+<text x="2057" y="1050" fill="#50667a" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">事件通过 JSON 载荷关联业务对象，</text>
+<text x="2057" y="1084" fill="#50667a" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">由应用校验其中的编号。</text>
+<rect x="1390" y="1273" width="535" height="446" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<text x="1415" y="1318" fill="#142d46" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="start">全局提问与单课测验</text>
+<path d="M1415 1339 L1900 1339" fill="none" stroke="#d3dfe7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="2057" y="1273" width="535" height="446" rx="10" fill="#ffffff" stroke="#bcccd9" stroke-width="1.6"/>
+<text x="2082" y="1318" fill="#142d46" font-family="Microsoft YaHei" font-size="24" font-weight="bold" text-anchor="start">关系与字段标记</text>
+<path d="M2082 1339 L2567 1339" fill="none" stroke="#d3dfe7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1416" y="1379" fill="#076d67" font-family="Microsoft YaHei" font-size="21" font-weight="bold" text-anchor="start">对话范围</text>
+<text x="1416" y="1413" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">每条消息都归属一名用户。课程号为空时，</text>
+<text x="1416" y="1444" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">范围限于本人当前可见的课程。</text>
+<text x="1416" y="1493" fill="#076d67" font-family="Microsoft YaHei" font-size="21" font-weight="bold" text-anchor="start">输入与来源</text>
+<text x="1416" y="1527" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">提问保存用户指定的额外条件。回答分别</text>
+<text x="1416" y="1558" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">记录取材课程和原文引用。</text>
+<text x="1416" y="1607" fill="#076d67" font-family="Microsoft YaHei" font-size="21" font-weight="bold" text-anchor="start">出题归属</text>
+<text x="1416" y="1641" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">课程唯一时直接出题，目标不明时先澄清。</text>
+<text x="1416" y="1672" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">每份测验关联一条本人提问和一门课程。</text>
+<path d="M2085 1376 L2165 1376" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2155 1386 L2155 1366" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2144 1386 L2144 1366" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2194" y="1383" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">有且仅有一个   1</text>
+<path d="M2085 1420 L2165 1420" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2155 1430 L2155 1410" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="2135" cy="1420" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="2194" y="1427" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">零个或一个   0..1</text>
+<path d="M2085 1464 L2165 1464" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M2163 1475 L2145 1464 L2163 1453" fill="none" stroke="#49657b" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="2135" cy="1464" r="7" stroke="#49657b" stroke-width="2.5" fill="#f6f8fb"/>
+<text x="2194" y="1471" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">零个或多个   0..*</text>
+<path d="M2082 1499 L2568 1499" fill="none" stroke="#d3dfe7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2085" y="1540" fill="#83500a" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">PK</text>
+<text x="2132" y="1540" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">主键</text>
+<text x="2252" y="1540" fill="#285e99" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">FK</text>
+<text x="2299" y="1540" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">外键成员</text>
+<circle cx="2097" cy="1577" r="5" stroke="#076d67" stroke-width="2.5" fill="#fff"/>
+<text x="2132" y="1584" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">允许 NULL，其余字段非空</text>
+<text x="2085" y="1628" fill="#076d67" font-family="Consolas" font-size="20" font-weight="bold" text-anchor="start">U1 / U2</text>
+<text x="2196" y="1628" fill="#142d46" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">表内唯一约束编号</text>
+<text x="2085" y="1676" fill="#50667a" font-family="Microsoft YaHei" font-size="19" font-weight="normal" text-anchor="start">同表同编号的字段共同组成一个唯一键。</text>
+<path d="M56 1740 L2592 1740" fill="none" stroke="#cad5df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="1776" fill="#50667a" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="start">连线表示数据库外键。课程与消息按用户及课程编号联合校验，资料只能激活自身的版本。</text>
+<text x="2592" y="1776" fill="#50667a" font-family="Microsoft YaHei" font-size="20" font-weight="normal" text-anchor="end">时间戳采用 UTC   ·   计划日期按北京时间解释</text>
+</svg>
